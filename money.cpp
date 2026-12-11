@@ -1,8 +1,3 @@
-// money.cc
-// Реализация класса Money.
-// Лабораторная работа №4, вариант 13.
-// Стиль: Google C++ Style Guide.
-
 #include "money.h"
 
 #include <ostream>
