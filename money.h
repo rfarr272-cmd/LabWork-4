@@ -1,8 +1,3 @@
-// money.h
-// Класс Money: рубли и копейки.
-// Лабораторная работа №4, вариант 13.
-// Стиль: Google C++ Style Guide.
-
 #ifndef LABA4_MONEY_H_
 #define LABA4_MONEY_H_
 
