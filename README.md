@@ -13,20 +13,20 @@
 1. Определение класса Money (файл money.h):
 Поля: unsigned int rubles_, short int kopeks_. \
 Инвариант: 0 <= kopeks_ <= 99, сумма не может быть отрицательной  \
-Свойства (accessors): rubles(), kopeks(). \
+Свойства (accessors): rubles(), kopeks(). 
 2. Конструкторы (не менее трёх):
 Money() — по умолчанию, инициализирует 0 руб. 0 коп. \
 Money(unsigned int rubles, short int kopeks) — с параметрами; вызывает Normalize() для приведения копеек к диапазону [0, 99] (излишек переносится в рубли, при отрицательных копейках — заимствование из рублей с насыщением до нуля). \
-Money(const Money& other) = default — конструктор копирования. \
-3. Перегрузка operator<< — дружественная функция, выводит поля в формате «X руб. Y коп.». \
+Money(const Money& other) = default — конструктор копирования. 
+3. Перегрузка operator<< — дружественная функция, выводит поля в формате «X руб. Y коп.». 
 4. Метод SubtractKopeks(unsigned int kopeks) const:
 Перевести текущую сумму в общее число копеек: total = rubles_ * 100 + kopeks_. \
 Вычесть kopeks. \
 Если total < 0, установить total = 0 (насыщение — исключения по Google Style Guide запрещены). \
-Вернуть новый объект Money через фабричный метод MoneyFromTotalKopeks(total). \
+Вернуть новый объект Money через фабричный метод MoneyFromTotalKopeks(total). 
 5. Вспомогательный метод Normalize():
 Если kopeks_ >= 100: перенести kopeks_ / 100 в rubles_, остаток — в kopeks_. \
-Если kopeks_ < 0: заимствовать из rubles_; если рублей не хватает — обнулить сумму. \
+Если kopeks_ < 0: заимствовать из rubles_; если рублей не хватает — обнулить сумму. 
 
 Тестирование
 
